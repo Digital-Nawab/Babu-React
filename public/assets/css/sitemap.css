@@ -1,0 +1,89 @@
+.map-menu {
+  /* text-transform: uppercase;
+
+
+
+
+
+    background-color: #5F60E7 !important;
+
+
+
+
+
+    border: 1px solid #5F60E7 !important;
+
+
+
+
+
+    color: #fff !important; */
+}
+.vertical-tree {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.vertical-tree ul {
+  padding-left: 45px;
+}
+.vertical-tree li {
+  margin: 0px 0;
+  list-style-type: none;
+  position: relative;
+  padding: 10px 5px 0px 4px;
+}
+.vertical-tree-span {
+  font-weight: 700;
+  color: #91abc5;
+  text-align: center;
+  font-size: 32px;
+  position: absolute;
+  top: 3px;
+  left: -43px;
+}
+.vertical-tree li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  right: auto;
+ left: -20px;
+  border-left: 1px solid #5f60e7;
+  bottom: 50px;
+}
+.vertical-tree li::after {
+  content: '';
+  position: absolute;
+  top: 26px;
+  width: 24px;
+  height: 20px;
+  right: auto;
+  left: -20px;
+  border-top: 1px solid #5f60e7;
+}
+.vertical-tree li a {
+  display: inline-block;
+  padding: 5px 20px;
+  text-decoration: none;
+  background-color: #f0f1ff;
+  color: #000000;
+  border: 1px solid #5F60E7;
+  font-size: 12px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.vertical-tree > ul > li::before, .vertical-tree > ul > li::after {
+  border: 0;
+}
+.vertical-tree li:last-child::before {
+  height: 27px;
+}
+.vertical-tree li a:hover, .vertical-tree li a:hover + ul li a {
+  background-color: #fc872b;
+  color: #ffffff;
+  border: 1px solid #fc872b;
+}
+.vertical-tree li a:hover + ul li::after, .vertical-tree li a:hover + ul li::before, .vertical-tree li a:hover + ul::before, .vertical-tree li a:hover + ul ul::before {
+  border-color: #CCC;
+}

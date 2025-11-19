@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Babu Group of Institutions</title>
+    <link href="/assets/img/favicon.png" rel="icon" />
+    <link href="/assets/css/font-awesome.css" rel="stylesheet" />
+    <link href="/assets/lib/animate/animate.min.css" rel="stylesheet" />
+    <link
+      href="/assets/lib/owlcarousel//assets/owl.carousel.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="/path/to/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="/assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="/assets/css/style.css" rel="stylesheet" />
+    <link href="/assets/css/responsive.css" rel="stylesheet" />
+    <link
+      href="/assets/css/bootstrap-datepicker.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      rel="stylesheet"
+      href="../cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.3.2/jquery-confirm.min.css"
+    />
+    <link href="/assets/css/lightgallery.css" rel="stylesheet" />
+    <link id="active-stylesheet" href="#" rel="stylesheet" type="text/css" />
+    <style>
+      .btn-laguage a {
+        color: #fff;
+      }
+
+      .student_nav .active {
+        background-color:  #ffffff;
+        color: #000 !important;
+        font-weight: 600;
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) start -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-X2DN6JK4HF"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-X2DN6JK4HF");
+    </script>
+
+    <!-- Google tag (gtag.js) end -->
+
+    <!-- Meta Pixel Code start -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "../connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "299477733220825");
+      fbq("track", "PageView");
+    </script>
+
+    <!-- End Meta Pixel Code -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <script src="../cdn.botpress.cloud/webchat/v1/inject.js"></script>
+    <script
+      src="../mediafiles.botpress.cloud/5d516fa1-24d4-4832-9304-636c4b3eade9/webchat/config.js"
+      defer
+    ></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script>
+      $(document).ready(function () {
+        $(".toggle").click(function () {
+          $(".sidebar-contact").toggleClass("active");
+          $(".toggle").toggleClass("active");
+        });
+      });
+    </script>
+
+    <!-- <script src="../code.jquery.com/jquery-3.7.0.min.js"></script> -->
+    <script src="/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/lib/wow/wow.min.js"></script>
+    <script src="/assets/lib/easing/easing.min.js"></script>
+    <script src="/assets/lib/waypoints/waypoints.min.js"></script>
+    <script src="/assets/lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="/assets/lib/counterup/counterup.min.js"></script>
+    <!-- Template Javascript -->
+    <script src="/assets/js/main.js"></script>
+    <script
+      src="/assets/js/bootstrap-datepicker.js"
+      type="text/javascript"
+    ></script>
+    <script src="../cdnjs.cloudflare.com/ajax/libs/jquery-confirm/3.3.2/jquery-confirm.min.js"></script>
+
+    <script src="/path/to/jquery.fancybox.min.js"></script>
+
+    <script>
+      Fancybox.bind("[data-fancybox]", {
+        // Your custom options
+      });
+      $(document).on("change", ".category", function () {
+        let url = $(this).val();
+        $.post(
+          "category-by-department.html",
+          {
+            service_url: url,
+            _token: "U4rh1LwGN1CjXPMt4wV9djM2gEHyskiT6etXGNwZ",
+          },
+          function (html) {
+            let obj = $.parseJSON(html);
+            $(".department").html(obj.data);
+            if (obj.code != 200) {
+              alert(obj.msg);
+            }
+          }
+        );
+      });
+    </script>
+
+    <script>
+      $(document).ready(function () {
+        const searchInput = $("#search-input");
+        const searchResults = $("#search-results");
+        const closeButton = $("#close-button");
+        const searchButton = $(".btn-search-list");
+        $("#search-input").on("input", function () {
+          let query = $(this).val();
+          $.ajax({
+            url: "https://www.yuvasathi.in/search",
+            data: { query: query },
+            success: function (data) {
+              searchResults.empty();
+              if (query === "") {
+                closeButton.hide();
+                searchButton.show();
+              } else if (
+                data &&
+                data.data &&
+                Array.isArray(data.data) &&
+                data.data.length === 0
+              ) {
+                searchResults.append(
+                  '<li class="empty-message text-danger p-1">We couldn\'t find any schemes.</li>'
+                );
+
+                closeButton.hide();
+                searchButton.show();
+              } else {
+                // console.log(data.length)
+                $.each(JSON.parse(data), function (index, user) {
+                  searchResults.append(
+                    `<li><a href="schemes-detail/%24%7buserc63c.html?.scheme_url}">${user?.scheme_title_eng}</a></li>`
+                  );
+                });
+
+                searchButton.hide();
+                closeButton.show();
+              }
+            },
+          });
+        });
+
+        closeButton.on("click", function () {
+          searchInput.val("");
+          searchResults.empty();
+          closeButton.hide();
+          searchButton.show();
+        });
+        $("body").on("click", function (event) {
+          if (
+            !searchInput.is(event.target) &&
+            !searchResults.is(event.target) &&
+            !closeButton.is(event.target)
+          ) {
+            searchInput.val("");
+            searchResults.empty();
+            closeButton.hide();
+            searchButton.show();
+          }
+        });
+      });
+    </script>
+
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=299477733220825&amp;ev=PageView&amp;noscript=1"
+    /></noscript>
+
+    <script>
+      $(document).ready(function () {
+        $(function () {
+          $("#startDate").datepicker({
+            format: "dd/mm/yyyy",
+          });
+        });
+      });
+
+      function changeLanguage(lang) {
+        window.location = "https://www.yuvasathi.in/change-language/" + lang;
+      }
+    </script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <script>
+      var $affectedElements = $(
+        "p, .navbar a, .top-btn-center a, button, h1, h2, h3, h4, h5, h6, span, .breadcrumb li"
+      ); // Can be extended, ex. $("div, p, span.someClass")
+
+      // Storing the original size in a data attribute so size can be reset
+      $affectedElements.each(function () {
+        var $this = $(this);
+        $this.data("orig-size", $this.css("font-size"));
+      });
+
+      let changeFont = 0;
+      if (sessionStorage.getItem("changeFont") != null) {
+        changeFont = parseInt(sessionStorage.getItem("changeFont"));
+      }
+
+      sessionStorage.setItem("changeFont", changeFont);
+
+      changeFontSize(changeFont);
+
+      $("#btn-increase").click(function () {
+        if (changeFont == 3) {
+          return false;
+        }
+        changeFontSize(1);
+        changeFont++;
+
+        sessionStorage.setItem("changeFont", changeFont);
+      });
+
+      $("#btn-decrease").click(function () {
+        if (changeFont == -3) {
+          return false;
+        }
+        changeFontSize(-1);
+        changeFont = changeFont - 1;
+
+        sessionStorage.setItem("changeFont", changeFont);
+      });
+
+      $("#btn-orig").click(function () {
+        changeFont = 0;
+        fontSizeReset();
+        sessionStorage.setItem("changeFont", changeFont);
+      });
+
+      function fontSizeReset() {
+        $affectedElements.each(function () {
+          var $this = $(this);
+          $this.css("font-size", $this.data("orig-size"));
+        });
+      }
+
+      function changeFontSize(direction) {
+        //	fontSizeReset();
+        $affectedElements.each(function () {
+          var $this = $(this);
+          $this.css("font-size", parseInt($this.css("font-size")) + direction);
+        });
+      }
+    </script>
+
+    <script>
+      // Function to show a confirmation popup
+      function showConfirmation(event, url) {
+        var result = confirm(
+          "यह लिंक आपको इस वेबसाइट के बाहर एक पृष्ठ/वेबसाइट पर ले जाएगा https://yuvasathi.in लिंक्ड पृष्ठ/वेबसाइट की सामग्री के संबंध में किसी भी प्रश्न के लिए, कृपया संबंधित वेबसाइट के वेबमास्टर से संपर्क करें।"
+        );
+        if (!result) {
+          event.preventDefault(); // Prevent following the link if "Cancel" is clicked
+        }
+      }
+
+      // Add click event listeners to each social media link
+      document
+        .querySelector(".instagram")
+        .addEventListener("click", function (event) {
+          showConfirmation(
+            event,
+            "https://www.instagram.com/yuvasathi.in/?next=%2F"
+          );
+        });
+
+      document
+        .querySelector(".linkedin")
+        .addEventListener("click", function (event) {
+          showConfirmation(
+            event,
+            "https://www.linkedin.com/company/yuva-sathi/"
+          );
+        });
+
+      document
+        .querySelector(".facebook")
+        .addEventListener("click", function (event) {
+          showConfirmation(
+            event,
+            "https://www.facebook.com/profile.php?id=100095152629435"
+          );
+        });
+
+      document
+        .querySelector(".twitter")
+        .addEventListener("click", function (event) {
+          showConfirmation(event, "https://twitter.com/YuvaSathi2023");
+        });
+
+      document
+        .querySelector(".youtube")
+        .addEventListener("click", function (event) {
+          showConfirmation(event, "https://www.youtube.com/@Yuvasathi2023");
+        });
+    </script>
+  </body>
+</html>

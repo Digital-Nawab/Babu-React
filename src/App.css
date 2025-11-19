@@ -1,0 +1,164 @@
+.section {
+    padding: 60px 0;
+    overflow: hidden;
+}
+.section-title {
+    text-align: center;
+    padding-bottom: 30px;
+}
+.section-title p {
+    margin: 15px 0 0 0;
+}
+.section-title h2 {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+    color: #222222;
+    font-family: "Raleway", sans-serif;
+}
+.services .icon-box {
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 0 29px 0 rgba(68, 88, 144, 0.12);
+    transition: all 0.3s ease-in-out;
+    border-radius: 8px;
+    z-index: 1;
+}
+.services .icon-box::before {
+    content: "";
+    position: absolute;
+    background: #160C40;
+    right: -60px;
+    top: -40px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    transition: all 0.3s;
+    z-index: -1;
+}
+.services .icon-box:hover::before {
+    background: #160C40;
+    right: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0px;
+}
+
+.services .icon {
+    margin: 0 auto 20px auto;
+    padding-top: 10px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    background: #160C40;
+    transition: all 0.3s ease-in-out;
+}
+.services .icon i {
+    font-size: 36px;
+    line-height: 1;
+    color: #fff !important;
+}
+.services .icon-box:hover .icon {
+    background: #fff;
+}
+.services .icon-box:hover .icon i {
+    color: #160C40 !important;
+}
+.bx {
+    font-family: boxicons !important;
+    font-weight: 400;
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+    display: inline-block;
+    text-transform: none;
+    speak: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.bx-file:before {
+    content: "\ead5";
+}
+.services .title {
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+.services .title a {
+    color: #111;
+}
+.services .description {
+    font-size: 15px;
+    line-height: 28px;
+    margin-bottom: 0;
+}
+.services .icon-box:hover .title a, .services .icon-box:hover .description {
+    color: #fff;
+}
+
+.box-a {
+    padding: 20px;
+    background-color: #002d5c;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 10px; 
+}
+
+.box-b {
+    padding: 10px 20px; 
+    color: white;
+}
+
+.box-a .box-b h5 {
+    color: #fff; 
+}
+
+hr {
+    border-top: 1px solid #fff; 
+    margin: 10px 0;
+}
+
+.view-btn {
+    padding: 10px;
+    width: 120px; 
+    color: #fff;
+    background-color: #002D5C;
+    border: none;
+    border-radius: 5px; 
+    cursor: pointer;
+    border: 2px solid white;
+    margin-right: 10px; 
+}
+
+.view-btn:hover {
+    background-color: #e3c60d;
+}
+
+
+.payment-section {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+  }
+  .payment-section .form-label {
+    font-weight: bold;
+  }
+  .payment-section .form-control {
+    border-radius: 5px;
+  }
+  .payment-section .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+
+  .application_nav .active{
+    background-color: #4aa8f2;
+    color: #fff !important;
+  }
